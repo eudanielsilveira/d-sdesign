@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel & Suzanne | Estúdio de Design</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-hero-pattern {
+            background: linear-gradient(to right bottom, rgba(17, 24, 39, 0.9), rgba(17, 24, 39, 0.95)), url('https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navegação -->
+    <header class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <div class="text-2xl font-bold tracking-tighter text-indigo-600">
+                D&S<span class="text-gray-800">Design</span>
+            </div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#inicio" class="text-gray-600 hover:text-indigo-600 font-medium transition">Início</a>
+                <a href="#servicos" class="text-gray-600 hover:text-indigo-600 font-medium transition">Serviços</a>
+                <a href="#portfolio" class="text-gray-600 hover:text-indigo-600 font-medium transition">Portfólio</a>
+                <a href="#depoimentos" class="text-gray-600 hover:text-indigo-600 font-medium transition">Depoimentos</a>
+                <a href="#sobre" class="text-gray-600 hover:text-indigo-600 font-medium transition">Sobre Nós</a>
+            </nav>
+            <a href="#contato" class="bg-indigo-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-indigo-700 transition shadow-lg">Faça um Orçamento</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-hero-pattern min-h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl mt-20">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                Design que dá vida à sua <span class="text-indigo-400">Marca</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10">
+                Criamos identidades visuais marcantes, desde banners de alta conversão até vestuário personalizado para o seu negócio decolar.
+            </p>
+            <a href="#portfolio" class="inline-block bg-white text-indigo-900 px-8 py-3 rounded-full font-bold text-lg hover:bg-gray-100 transition shadow-xl">
+                Ver nossos trabalhos
+            </a>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">O que nós fazemos</h2>
+                <div class="mt-2 h-1 w-20 bg-indigo-600 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="p-8 bg-gray-50 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="text-indigo-600 text-4xl mb-4 group-hover:scale-110 transition-transform">🏪</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Banners para Lojas</h3>
+                    <p class="text-gray-600 text-sm">Artes impactantes para fachadas, promoções e sinalização interna que atraem o olhar do cliente.</p>
+                </div>
+
+                <div class="p-8 bg-gray-50 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="text-indigo-600 text-4xl mb-4 group-hover:scale-110 transition-transform">📱</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Criativos Digitais</h3>
+                    <p class="text-gray-600 text-sm">Posts, stories e anúncios de alta conversão projetados para turbinar suas redes sociais e campanhas.</p>
+                </div>
+
+                <div class="p-8 bg-gray-50 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="text-indigo-600 text-4xl mb-4 group-hover:scale-110 transition-transform">🪪</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Cartões de Visita</h3>
+                    <p class="text-gray-600 text-sm">A primeira impressão é a que fica. Cartões elegantes, modernos e profissionais para seu networking.</p>
+                </div>
+
+                <div class="p-8 bg-gray-50 rounded-2xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 group">
+                    <div class="text-indigo-600 text-4xl mb-4 group-hover:scale-110 transition-transform">👕</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Camisas Estilizadas</h3>
+                    <p class="text-gray-600 text-sm">Estampas exclusivas para uniformes de equipe, eventos ou para a sua própria marca de roupas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfólio -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">Nosso Portfólio</h2>
+                <div class="mt-2 h-1 w-20 bg-indigo-600 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-600">Um pouco dos projetos que já desenvolvemos para nossos clientes.</p>
+            </div>
+
+            <!-- Grid de Imagens do Portfólio -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-sm cursor-pointer">
+                    <!-- Substitua o link do src pela imagem real do seu portfólio -->
+                    <img src="https://via.placeholder.com/600x400/e2e8f0/475569?text=Imagem+do+Projeto+1" alt="Projeto 1" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-indigo-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-white font-bold text-xl mb-1">Banner Promocional</h3>
+                        <p class="text-indigo-200 text-sm">Design para Loja Física</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-sm cursor-pointer">
+                    <img src="https://via.placeholder.com/600x400/e2e8f0/475569?text=Imagem+do+Projeto+2" alt="Projeto 2" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-indigo-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-white font-bold text-xl mb-1">Criativo para Meta Ads</h3>
+                        <p class="text-indigo-200 text-sm">Campanha de Tráfego</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="group relative overflow-hidden rounded-xl shadow-sm cursor-pointer">
+                    <img src="https://via.placeholder.com/600x400/e2e8f0/475569?text=Imagem+do+Projeto+3" alt="Projeto 3" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-indigo-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-white font-bold text-xl mb-1">Cartão de Visita</h3>
+                        <p class="text-indigo-200 text-sm">Identidade Visual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 sm:text-4xl">O que dizem sobre nós</h2>
+                <div class="mt-2 h-1 w-20 bg-indigo-600 mx-auto rounded"></div>
+            </div>
+
+            <!-- Grid de Depoimentos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 relative">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"O trabalho do Daniel e da Suzanne superou todas as minhas expectativas! O banner da nossa loja ficou incrível e chamou muita atenção dos clientes na rua."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full flex items-center justify-center text-indigo-700 font-bold text-xl mr-4">
+                            M
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Marcos S.</h4>
+                            <p class="text-sm text-gray-500">Lojista</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 relative">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"Precisávamos de camisetas estilizadas para a equipe e a arte entregue foi fantástica. Muito atenciosos durante todo o processo de criação."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full flex items-center justify-center text-indigo-700 font-bold text-xl mr-4">
+                            A
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Ana P.</h4>
+                            <p class="text-sm text-gray-500">Empreendedora</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 relative">
+                    <div class="text-yellow-400 text-xl mb-4">★★★★★</div>
+                    <p class="text-gray-600 italic mb-6">"Os criativos que encomendei aumentaram muito o engajamento do meu negócio. Design limpo, moderno e direto ao ponto. Recomendo de olhos fechados."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-indigo-200 rounded-full flex items-center justify-center text-indigo-700 font-bold text-xl mr-4">
+                            J
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">João C.</h4>
+                            <p class="text-sm text-gray-500">Gestor de Tráfego</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre / Call to Action -->
+    <section id="sobre" class="py-20 bg-indigo-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Criatividade em Dose Dupla</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto mb-10">
+                Somos apaixonados por transformar ideias em soluções visuais incríveis. Unimos técnica, estética e estratégia para garantir que a sua marca se destaque no mercado físico e digital.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer / Contato -->
+    <footer id="contato" class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <div class="text-2xl font-bold text-white mb-2">D&S Design</div>
+                <p class="text-sm">Impulsionando negócios com design de qualidade.</p>
+                <p class="text-sm mt-2 text-gray-500">São José, SC</p>
+            </div>
+            <div class="flex flex-col items-center md:items-end">
+                <p class="text-white font-medium mb-2">Vamos conversar?</p>
+                <a href="mailto:contato@dsdesign.com.br" class="text-indigo-400 hover:text-indigo-300 transition text-lg font-semibold">
+                    contato@dsdesign.com.br
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
